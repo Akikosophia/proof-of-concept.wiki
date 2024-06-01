@@ -1,4 +1,4 @@
-### Maandag 
+### Maandag naar de opdrachtgever
 
 Taken:
 * Vragenlijst voorbereiden
@@ -11,4 +11,6 @@ Taken:
 
 ### Analyseren: 
 
+### Dinsdag
 
+Klaarzetten van
