@@ -18,6 +18,8 @@ Feedback: Lazy loading, fallback font.
 
 Responsive, Toegankelijkheid, micro interacties, ui states, (interactie principes) feedback & feedforward, UI events, Progressive enhancement, Pleasurable ui, User generated content, Performance.Lazy loading, Client side JS, Client side fetch en server side(technieken). Responsive images, Cumulative Layout shift, Core web vitals. View transitions.
 
+Dagelijkse taak: Wiki bijhouden
+
 ### Analyseren: 
 
 ### Dinsdag
