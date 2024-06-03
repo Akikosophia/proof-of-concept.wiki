@@ -4,6 +4,7 @@ Taken
 * Onderzoek doen naar Deloitte
 * Vragenlijst voorbereiden
 * Debriefing schrijven
+* Uml diagram
 * Sitemap maken
 * Mindmap maken
 * Inspiratie opzoeken
