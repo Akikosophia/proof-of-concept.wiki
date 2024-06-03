@@ -1,6 +1,6 @@
 ### Maandag naar de opdrachtgever
 
-Taken:
+Taken
 * Onderzoek doen naar Deloitte
 * Vragenlijst voorbereiden
 * Debriefing schrijven
