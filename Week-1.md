@@ -29,12 +29,12 @@ Dagelijkse taak: Wiki bijhouden.
 ### Dinsdag
 
 ### Analyseren: De opdracht (kort samengevat)
-Dus we maken 1 pagina met daarin categorieën en subcategorieën (gesorteerd en gefilterd) En daarbij dan ook de prompt waarin je de tekst kan invullen in de invoervelden. (of dat er al wat onder geselecteerd staat). 
+We maken 1 pagina met daarin categorieën en subcategorieën (gesorteerd en gefilterd) En daarbij prompts waarin je de tekst kan invullen in de invoervelden. (of dat er al wat onder geselecteerd staat). 
 
 ### Analyseren: Userstorie
-De user storie is de gebruiker (werknemer) wilt informatie  vinden en op zoeken.
+Userstorie: De gebruiker (werknemer) wilt informatie vinden en op zoeken.
 
-### Analyseren: Debriefing
+### Analyseren: Briefing
 
 <img width="519" alt="Scherm­afbeelding 2024-06-04 om 11 15 01" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/55f309e5-c787-4f5c-9046-f7553ad3e7e1">
 
