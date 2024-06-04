@@ -34,8 +34,7 @@ Foto:
 
 <img width="522" alt="Scherm­afbeelding 2024-06-04 om 11 15 25" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/8137262b-9152-4e1b-baf8-a18d47fed064">
 
+### Analyseren: Project board
+https://github.com/users/Akikosophia/projects/4/views/7
 
-
-
-
-Klaarzetten van node js.
+### Bouwen: klaarzetten van Node js.
