@@ -34,7 +34,7 @@ We maken 1 pagina met daarin categorieën en subcategorieën (gesorteerd en gefi
 ### Analyseren: Userstorie
 Userstorie: De gebruiker (werknemer) wilt informatie vinden en op zoeken.
 
-### Analyseren: Briefing
+### Analyseren: Debriefing
 
 <img width="519" alt="Scherm­afbeelding 2024-06-04 om 11 15 01" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/55f309e5-c787-4f5c-9046-f7553ad3e7e1">
 
