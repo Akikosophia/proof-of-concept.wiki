@@ -22,7 +22,7 @@ Pleasurable ui, User generated content, Performance(break the web).Lazy loading,
 
 Dagelijkse taak: Wiki bijhouden.
 
-### Analyseren: 
+### Analyseren: Development lifecycle
 
 Foto:
 
@@ -36,5 +36,11 @@ Foto:
 
 ### Analyseren: Project board
 https://github.com/users/Akikosophia/projects/4/views/7
+
+Analyseren: Mindmap
+<img width="950" alt="Scherm­afbeelding 2024-06-04 om 12 05 44" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/17811b6e-9ccc-4a67-afe2-7c75d5525e6e">
+
+Analyseren: Sitemap 
+![afbeelding](https://github.com/Akikosophia/proof-of-concept/assets/144008863/0d082ef5-8512-45c2-a0af-58e7e29ee871)
 
 ### Bouwen: klaarzetten van Node js.
