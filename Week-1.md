@@ -28,4 +28,14 @@ Foto:
 
 ### Dinsdag
 
+### Analyseren: Debriefing
+
+<img width="519" alt="Scherm­afbeelding 2024-06-04 om 11 15 01" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/55f309e5-c787-4f5c-9046-f7553ad3e7e1">
+
+<img width="522" alt="Scherm­afbeelding 2024-06-04 om 11 15 25" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/8137262b-9152-4e1b-baf8-a18d47fed064">
+
+
+
+
+
 Klaarzetten van node js.
