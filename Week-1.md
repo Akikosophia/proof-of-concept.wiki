@@ -24,9 +24,15 @@ Dagelijkse taak: Wiki bijhouden.
 
 ### Analyseren: Development lifecycle
 
-Foto:
+### Analyseren: Briefing
 
 ### Dinsdag
+
+### Analyseren: De opdracht (kort samengevat)
+Dus we maken 1 pagina met daarin categorieën en subcategorieën (gesorteerd en gefilterd) En daarbij dan ook de prompt waarin je de tekst kan invullen in de invoervelden. (of dat er al wat onder geselecteerd staat). 
+
+### Analyseren: Userstorie
+De user storie is de gebruiker (werknemer) wilt informatie  vinden en op zoeken.
 
 ### Analyseren: Debriefing
 
@@ -35,12 +41,15 @@ Foto:
 <img width="522" alt="Scherm­afbeelding 2024-06-04 om 11 15 25" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/8137262b-9152-4e1b-baf8-a18d47fed064">
 
 ### Analyseren: Project board
+Hier hebben we gezamelijk een project board met Lesley, Seijno.
 https://github.com/users/Akikosophia/projects/4/views/7
 
 ### Analyseren: Mindmap
+We hebben een mindmap gemaakt met wat informatie over het bedrijf.
 <img width="950" alt="Scherm­afbeelding 2024-06-04 om 12 05 44" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/17811b6e-9ccc-4a67-afe2-7c75d5525e6e">
 
 ### Analyseren: Sitemap 
+Hier beschrijven de categorieën en subcategorieën van Deloitte die we hebben gekregen in een JSON bestand.
 ![afbeelding](https://github.com/Akikosophia/proof-of-concept/assets/144008863/0d082ef5-8512-45c2-a0af-58e7e29ee871)
 
 ### Bouwen: klaarzetten van Node js.
