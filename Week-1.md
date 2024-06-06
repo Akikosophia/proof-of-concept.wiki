@@ -53,3 +53,10 @@ Hier beschrijven de categorieën en subcategorieën van Deloitte die we hebben g
 ![afbeelding](https://github.com/Akikosophia/proof-of-concept/assets/144008863/0d082ef5-8512-45c2-a0af-58e7e29ee871)
 
 ### Bouwen: klaarzetten van Node js.
+
+### Woensdag
+
+### Analyseren: De ontwerp vraag
+
+### Ontwerp: Schets Control flow
+
