@@ -56,7 +56,7 @@ Hier beschrijven de categorieën en subcategorieën van Deloitte die we hebben g
 
 ### Woensdag
 
-### Analyseren: De ontwerp vraag
+### Analyseren: de vraag van de opdrachtgever en de oplossingsrichting die we hebben bedacht
 
 ### Ontwerp: Schets Control flow
 
