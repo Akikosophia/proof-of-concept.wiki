@@ -54,7 +54,10 @@ Hier beschrijven de categorieën en subcategorieën van Deloitte die we hebben g
 
 ### Woensdag
 
-### Analyseren: de vraag van de opdrachtgever en de oplossingsrichting die we hebben bedacht
+### Analyseren: de vraag van de opdrachtgever en de oplossingsrichting die we hebben bedacht.
+
+### Wat is de corefunctionaliteit
+
 
 ### Ontwerp: Schets Control flow:
 
