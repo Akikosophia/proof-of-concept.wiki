@@ -52,11 +52,22 @@ We hebben een mindmap gemaakt met wat informatie over het bedrijf.
 Hier beschrijven de categorieën en subcategorieën van Deloitte die we hebben gekregen in een JSON bestand.
 ![afbeelding](https://github.com/Akikosophia/proof-of-concept/assets/144008863/0d082ef5-8512-45c2-a0af-58e7e29ee871)
 
-### Bouwen: klaarzetten van Node js.
-
 ### Woensdag
 
 ### Analyseren: de vraag van de opdrachtgever en de oplossingsrichting die we hebben bedacht
 
-### Ontwerp: Schets Control flow
+### Ontwerp: Schets Control flow:
+
+![20240605_111942](https://github.com/Akikosophia/proof-of-concept/assets/144008863/76822bea-a7c2-46d1-bce8-ec2fd9c32f74)
+
+### Donderdag
+
+Wireframe 1
+![20240607_123118](https://github.com/Akikosophia/proof-of-concept/assets/144008863/6f9edca1-1ce5-40ba-af86-54edc82dfee6)
+
+Wireframe 2
+![20240607_123102](https://github.com/Akikosophia/proof-of-concept/assets/144008863/6f32af8e-e34c-4c37-a694-d50f99199ae9)
+
+
+
 
