@@ -65,12 +65,15 @@ Hier beschrijven de categorieën en subcategorieën van Deloitte die we hebben g
 
 ### Donderdag
 
+Bouwen: Menu
+
+
+
 Wireframe 1
 ![20240607_123118](https://github.com/Akikosophia/proof-of-concept/assets/144008863/6f9edca1-1ce5-40ba-af86-54edc82dfee6)
 
 Wireframe 2
 ![20240607_123102](https://github.com/Akikosophia/proof-of-concept/assets/144008863/6f32af8e-e34c-4c37-a694-d50f99199ae9)
-
 
 
 
