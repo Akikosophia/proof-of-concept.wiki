@@ -2,7 +2,8 @@
 
 ### Ontwerpen: Wireflow Mobile Schetsen
 
-
+![20240613_130150](https://github.com/Akikosophia/proof-of-concept/assets/144008863/9d6f177b-8fee-43e2-8dad-3e1e0a6c333c)
+![20240613_130133](https://github.com/Akikosophia/proof-of-concept/assets/144008863/24d93ba0-1145-48cd-85a4-7417b6925e7f)
 
 ### Bouwen: Menu Progressive enhancement
 
