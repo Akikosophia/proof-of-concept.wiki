@@ -1,8 +1,8 @@
 ### Woensdag
 
-### Schetsen
+### Ontwerpen: Wireflow Mobile Schetsen
 
-Foto's
+
 
 ### Bouwen: Menu Progressive enhancement
 
@@ -10,7 +10,7 @@ Foto's
 
 [CSS: Menu](https://github.com/Akikosophia/proof-of-concept/blob/248dfbd8eb4a8b80f09c512ecace8010eac26328/public/style.css#L77-L137)
 
-Doordat ik :target heb gebruikt in mijn nav zorgt dit ervoor dat ik het menu uit en in kan klappen dit doe ik ook zonder Javascript.
+Doordat ik :target heb gebruikt in mijn menu zorgt dit ervoor dat ik het menu in en uit kan klappen. Hierdoor hoef ik geen javascript te gebruiken
 
-Ik gebruik position absolute
+
 
