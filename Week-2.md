@@ -15,7 +15,8 @@ Doordat ik :target heb gebruikt in mijn menu zorgt dit ervoor dat ik het menu in
 ### Testen: Validator 
 
 Screenshot: 
-![Scherm­afbeelding 2024-06-14 om 22 07 20](https://github.com/Akikosophia/proof-of-concept/assets/144008863/9e6606af-6cd6-42fa-97b5-b526ca1a40e9)
+<img width="710" alt="Scherm­afbeelding 2024-06-14 om 22 11 48" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/1ab40f76-e09a-46db-b04a-77abfc6017b0">
+
 
 Screenshot bewerkt
 
