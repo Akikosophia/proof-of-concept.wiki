@@ -4,9 +4,6 @@
 ![20240613_133139](https://github.com/Akikosophia/proof-of-concept/assets/144008863/b7746495-d81f-43d3-9454-373f360f98fe)
 ![20240613_133123](https://github.com/Akikosophia/proof-of-concept/assets/144008863/df62effd-deaf-424e-99ce-a72cd5f0b83a)
 
-
-
-
 ### Bouwen: Menu Progressive enhancement
 
 [Menu EJS](https://github.com/Akikosophia/proof-of-concept/blob/248dfbd8eb4a8b80f09c512ecace8010eac26328/views/home.ejs#L10-L23)
@@ -15,5 +12,12 @@
 
 Doordat ik :target heb gebruikt in mijn menu zorgt dit ervoor dat ik het menu in en uit kan klappen. Hierdoor hoef ik geen javascript te gebruiken
 
+### Testen: Validator 
 
+Screenshot: 
+![Scherm­afbeelding 2024-06-14 om 22 07 20](https://github.com/Akikosophia/proof-of-concept/assets/144008863/f840f89e-b439-427f-b270-d60c4d75303c)
+
+Screenshot bewerkt
+
+### Testen: User test
 
