@@ -12,18 +12,23 @@
 
 Doordat ik :target heb gebruikt in mijn menu zorgt dit ervoor dat ik het menu in en uit kan klappen. Hierdoor hoef ik geen javascript te gebruiken
 
-
 ### Bouwen: Data ophalen
 
 ### Hier haal ik alle data op alleen staat dit nog niet op de juiste plek
 
-![proof-of-concept-qzex onrender com_](https://github.com/Akikosophia/proof-of-concept/assets/144008863/4b34a98d-f929-4391-b4a7-32374289125b)
+<img width="206" alt="Scherm­afbeelding 2024-06-18 om 13 29 13" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/7b24f75a-0a31-4306-8c1c-845e217643e0">
 
 ### Bouwen:
-Screenshots:
+
 [EJS ](https://github.com/Akikosophia/proof-of-concept/blob/bf4978d0fccacd1b4083c0ddbf2e2a9c179c4880/views/home.ejs#L30-L50)
 
+* Screenshots EJS
+<img width="533" alt="Scherm­afbeelding 2024-06-18 om 13 30 06" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/12d47f23-d0ab-425c-8f09-3d784a786032">
+
 [Data ophalen Server.js](https://github.com/Akikosophia/proof-of-concept/blob/bf4978d0fccacd1b4083c0ddbf2e2a9c179c4880/server.js#L29-L40)
+
+* Screenshots server
+<img width="543" alt="Scherm­afbeelding 2024-06-18 om 13 30 28" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/1684eb0b-b577-4e24-a2f0-8743d878bb6c">
 
 ### Testen: Validator 
 
