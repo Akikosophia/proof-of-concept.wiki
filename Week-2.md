@@ -12,6 +12,19 @@
 
 Doordat ik :target heb gebruikt in mijn menu zorgt dit ervoor dat ik het menu in en uit kan klappen. Hierdoor hoef ik geen javascript te gebruiken
 
+
+### Bouwen: Data ophalen
+
+### Hier haal ik alle data op alleen staat dit nog niet op de juiste plek
+
+![proof-of-concept-qzex onrender com_](https://github.com/Akikosophia/proof-of-concept/assets/144008863/4b34a98d-f929-4391-b4a7-32374289125b)
+
+### Bouwen:
+Screenshots:
+[EJS ](https://github.com/Akikosophia/proof-of-concept/blob/bf4978d0fccacd1b4083c0ddbf2e2a9c179c4880/views/home.ejs#L30-L50)
+
+[Data ophalen Server.js](https://github.com/Akikosophia/proof-of-concept/blob/bf4978d0fccacd1b4083c0ddbf2e2a9c179c4880/server.js#L29-L40)
+
 ### Testen: Validator 
 
 * Screenshot: 
