@@ -68,7 +68,7 @@ Wireframe 1
 
 Alle de data word op een pagina gerenderd.
 
-Hier heb ik de categorieen met subcategorieën in de sidebar
+Hier heb ik de categorieen met subcategorieën in het dropdown menu
 ![20240607_123118](https://github.com/Akikosophia/proof-of-concept/assets/144008863/6f9edca1-1ce5-40ba-af86-54edc82dfee6)
 
 Wireframe 2
