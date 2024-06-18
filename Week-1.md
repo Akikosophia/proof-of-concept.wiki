@@ -56,8 +56,7 @@ Hier beschrijven de categorieën en subcategorieën van Deloitte die we hebben g
 
 ### Analyseren: de vraag van de opdrachtgever en de oplossingsrichting die we hebben bedacht.
 
-### Wat is de corefunctionaliteit
-
+### Wat is de corefunctionaliteit: Prompt versturen
 
 ### Ontwerp: Schets Control flow:
 
@@ -72,4 +71,5 @@ Wireframe 2
 ![20240607_123102](https://github.com/Akikosophia/proof-of-concept/assets/144008863/6f32af8e-e34c-4c37-a694-d50f99199ae9)
 
 ### Uml diagram
+
 
