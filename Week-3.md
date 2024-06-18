@@ -11,8 +11,6 @@ Problemen die ik tegen nu tegen kom zijn dat ik ook een sidebar moet maken in mi
 
 ### Ontwerp: Nieuwe layout schets 
 
-Hier maak ik een nieuwe layout ik haal de categorieën uit het dropdown menu.
-
-Hier pas ik deze schets toe als structuur.
+Hier maak ik een nieuwe layout ik haal de categorieën uit het dropdown menu. Hier pas ik deze schets toe als structuur.
 
 
