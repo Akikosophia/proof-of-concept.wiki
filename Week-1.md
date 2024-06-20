@@ -2,8 +2,6 @@
 
 Dagelijkse taak: Wiki bijhouden.
 
-### Analyseren: Development lifecycle
-
 ### Analyseren: Briefing
 
 ### Dinsdag
