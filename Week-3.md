@@ -21,6 +21,22 @@ Hier maak ik een nieuwe layout ik haal de categorieën uit het dropdown menu. Hi
 
 ![20240619_212625](https://github.com/Akikosophia/proof-of-concept/assets/144008863/9c42a26e-6c4f-42f0-99ac-8f7b2245926e)
 
+### Toegankelijkheid lighthouse test
+
+<img width="808" alt="Scherm­afbeelding 2024-06-20 om 14 32 54" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/5b2928e4-b4e2-40be-b635-0d4ab899208f">
+
+<img width="1440" alt="Scherm­afbeelding 2024-06-20 om 14 37 26" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/908c04dd-4c0d-4023-a484-5a0c35fde8fc">
+
+### Performance test
+
+Mobile
+<img width="896" alt="Scherm­afbeelding 2024-06-20 om 14 38 34" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/84ac0d62-31b9-405d-bf72-c3b03742cc40">
+
+Desktop:
+<img width="1440" alt="Scherm­afbeelding 2024-06-21 om 11 26 34" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/df3509d7-8fd1-46c4-839b-26b9453df527">
+
+
+
 ### Testen: User test
 
 ### Scenario
@@ -28,16 +44,14 @@ De werknemer van Deloitte is niet bekend met het gebruiken van de headstart (cha
 Hij heeft weinig tijd en is op zoek naar de juiste informatie.
 
 Jason heeft mijn website getest
--
--
--
-
+- Button van de subcategorieen andere kleur geven
+- Buttons maken subcategorieen maken
 
 Anna kyra heeft mijn website getest
 
--
--
--
+- De details summary weghalen en dan op en laten
+- Buttons maken subcategorieen
+- Invoerveld een button van maken
 
 
 
