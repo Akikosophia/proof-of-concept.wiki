@@ -4,6 +4,10 @@ Bouwen: Data ophalen, samenvoegen van de categorieën, subcategorieën en prompt
 
 [Server JS](https://github.com/Akikosophia/proof-of-concept/blob/64e96e8a792433a2e9701b043f54847690505d4b/server.js#L28-L101)
 
+<img width="700" alt="Scherm­afbeelding 2024-06-21 om 12 00 52" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/7a2042d4-565e-48b2-a2af-b39170be1bdc">
+
+<img width="512" alt="Scherm­afbeelding 2024-06-21 om 12 01 33" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/2fd0125c-c11d-4c08-95e5-9cabf081399b">
+
 ### Dinsdag
 
 ### Testen: Menu dropdown / sidebar issue
