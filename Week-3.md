@@ -21,6 +21,10 @@ Hier maak ik een nieuwe layout ik haal de categorieën uit het dropdown menu. Hi
 
 ![20240619_212625](https://github.com/Akikosophia/proof-of-concept/assets/144008863/9c42a26e-6c4f-42f0-99ac-8f7b2245926e)
 
+### Bouwen
+
+[Responsive](https://github.com/Akikosophia/proof-of-concept/blob/9c38aad192d98e338cc78581faf6bbf38f283160/public/style.css#L368-L522)
+
 ### Toegankelijkheid lighthouse test
 
 <img width="808" alt="Scherm­afbeelding 2024-06-20 om 14 32 54" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/5b2928e4-b4e2-40be-b635-0d4ab899208f">
@@ -32,7 +36,6 @@ Hier maak ik een nieuwe layout ik haal de categorieën uit het dropdown menu. Hi
 Ik heb andere kleuren gebruikt voor de blokken gemaakt want de kleuren die ik mee had gekregen hadden geen goede contrast.
 
 <img width="1430" alt="Scherm­afbeelding 2024-06-21 om 12 06 22" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/1252326b-de9e-4ff0-b859-8eaa17a1c9f7">
-
 
 ### Performance test
 
