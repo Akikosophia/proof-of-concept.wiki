@@ -72,5 +72,5 @@ Anna kyra heeft mijn website getest
 - Buttons maken subcategorieën
 - Invoerveld een button van maken
 
-
+### Integreren
 
