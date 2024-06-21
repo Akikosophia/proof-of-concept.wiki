@@ -41,6 +41,13 @@ Ik heb andere kleuren gebruikt voor de blokken gemaakt want de kleuren die ik me
 
 <img width="1430" alt="Scherm­afbeelding 2024-06-21 om 12 06 22" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/1252326b-de9e-4ff0-b859-8eaa17a1c9f7">
 
+<img width="1440" alt="Scherm­afbeelding 2024-06-21 om 12 33 10" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/aa0d8776-caf7-4367-b405-7c0948ffbab8">
+
+<img width="1440" alt="Scherm­afbeelding 2024-06-21 om 12 32 32" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/c7916027-6470-46c3-90e5-8367ce950870">
+
+<img width="1440" alt="Scherm­afbeelding 2024-06-21 om 12 32 28" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/c1a77ea4-0c5b-4dc1-9292-4e8c6e9f4568">
+
+
 ### Performance test
 
 Mobile
