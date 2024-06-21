@@ -54,7 +54,10 @@ Alle de data word op een pagina gerenderd.
 Hier heb ik de categorieen met subcategorieën in de sidebar
 ![20240607_123102](https://github.com/Akikosophia/proof-of-concept/assets/144008863/6f32af8e-e34c-4c37-a694-d50f99199ae9)
 
+Wireframe 3
+![20240621_093722](https://github.com/Akikosophia/proof-of-concept/assets/144008863/20cd87fe-3b70-44ec-815a-a098b1d68540)
 
+![20240621_093709](https://github.com/Akikosophia/proof-of-concept/assets/144008863/97919fda-baa1-499c-adf2-b5b1670ae516)
 
 ### Uml diagram
 
