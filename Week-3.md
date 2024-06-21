@@ -48,6 +48,15 @@ Ik heb andere kleuren gebruikt voor de blokken gemaakt want de kleuren die ik me
 <img width="1440" alt="Scherm­afbeelding 2024-06-21 om 12 32 28" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/c1a77ea4-0c5b-4dc1-9292-4e8c6e9f4568">
 
 
+### Bouwen: Invoervelden aanpassen 
+
+[Server JS](https://github.com/Akikosophia/proof-of-concept/blob/5b460848b87771100782dabc7fd1d42825d3c460/server.js#L250-L322)
+
+<img width="684" alt="Scherm­afbeelding 2024-06-21 om 13 19 26" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/6c48390d-cd0e-4153-8753-4c50d57bc85f">
+
+<img width="697" alt="Scherm­afbeelding 2024-06-21 om 13 19 08" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/f1b320a4-088d-4bc2-8ec7-f9c50b7e4ad3">
+
+
 ### Performance test
 
 Mobile
