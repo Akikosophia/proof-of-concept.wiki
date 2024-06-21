@@ -2,6 +2,8 @@
 
 Bouwen: Data ophalen, samenvoegen van de categorieën, subcategorieën en prompts.
 
+[Server JS](https://github.com/Akikosophia/proof-of-concept/blob/64e96e8a792433a2e9701b043f54847690505d4b/server.js#L28-L101)
+
 ### Dinsdag
 
 ### Testen: Menu dropdown / sidebar issue
