@@ -27,6 +27,13 @@ Hier maak ik een nieuwe layout ik haal de categorieën uit het dropdown menu. Hi
 
 <img width="1440" alt="Scherm­afbeelding 2024-06-20 om 14 37 26" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/908c04dd-4c0d-4023-a484-5a0c35fde8fc">
 
+### Color contrast analyzer
+
+Ik heb andere kleuren gebruikt voor de blokken gemaakt want de kleuren die ik mee had gekregen hadden geen goede contrast.
+
+<img width="1430" alt="Scherm­afbeelding 2024-06-21 om 12 06 22" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/1252326b-de9e-4ff0-b859-8eaa17a1c9f7">
+
+
 ### Performance test
 
 Mobile
@@ -35,8 +42,6 @@ Mobile
 Desktop:
 <img width="1440" alt="Scherm­afbeelding 2024-06-21 om 11 26 34" src="https://github.com/Akikosophia/proof-of-concept/assets/144008863/df3509d7-8fd1-46c4-839b-26b9453df527">
 
-
-
 ### Testen: User test
 
 ### Scenario
@@ -44,13 +49,13 @@ De werknemer van Deloitte is niet bekend met het gebruiken van de headstart (cha
 Hij heeft weinig tijd en is op zoek naar de juiste informatie.
 
 Jason heeft mijn website getest
-- Button van de subcategorieen andere kleur geven
-- Buttons maken subcategorieen maken
+- Button van de subcategorieën andere kleur geven
+- Buttons maken subcategorieën maken
 
 Anna kyra heeft mijn website getest
 
 - De details summary weghalen en dan op en laten
-- Buttons maken subcategorieen
+- Buttons maken subcategorieën
 - Invoerveld een button van maken
 
 
